@@ -1,0 +1,13 @@
+# 忽略临时文件夹
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.idea/
+
+# 忽略自动生成的项目文件
+*.sln
+*.vcxproj
+*.user
