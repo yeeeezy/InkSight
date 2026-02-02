@@ -10,7 +10,7 @@ Time Pressure: You have exactly 120 seconds to solve the maze. Failure to reach 
 
 Resource Management: Ammo is scarce. You must look for Floating Ammo Crates scattered throughout the maze to replenish your supplies.
 
-Controls: Standard First-Person / Top-Down navigation (WASD) with Mouse steering for precise movement.
+Controls: Standard First-Person navigation (WASD) with Mouse steering for precise movement.
 
 🚀 Technical Implementation (C++)
 AmmoPickup System:
@@ -53,7 +53,7 @@ Dynamic HUD: Real-time ammo count and countdown timer bound directly to C++ vari
 
 资源管理：子弹资源稀缺。你必须寻找散落在迷宫各处的漂浮弹药箱来补充补给。
 
-控制方式：标准的键盘（WASD）移动与鼠标转向，支持第一人称或顶视角导航，实现精准操作。
+控制方式：标准的键盘（WASD）移动与鼠标转向，支持第一人称，实现精准操作。
 
 🚀 技术实现 (C++)
 弹药拾取系统 (AmmoPickup System)：
